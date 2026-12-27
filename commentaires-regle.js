@@ -492,12 +492,41 @@ Aujourd'hui, je chercherai la paix non seulement pour la recevoir, mais pour la 
   },
 
 
-  5: {
-    titre: "Marcher sous la conduite de l'Évangile",
-    comprendre: "",
-    mediter: "",
-    vivre: ""
-  },
+  
+5: {
+    titre: `Marcher sous la conduite de l’Évangile`,
+
+    comprendre: `Après avoir entendu l’appel du Seigneur et découvert qu’il nous invite à la vie véritable, saint Benoît nous montre maintenant comment répondre à cet appel. Il ne suffit pas d’avoir entendu la voix de Dieu, ni même d’avoir éprouvé le désir de le suivre : il faut se mettre en marche. La vie chrétienne n’est pas seulement une conviction intérieure ou un sentiment religieux que l’on chercherait à préserver. Elle prend forme dans une manière de vivre, dans des choix, des gestes et des actes qui donnent corps à notre réponse au Seigneur.
+
+Saint Benoît reprend l’image biblique des reins ceints. Dans l’Écriture, cette image évoque celui qui se prépare à partir, qui rassemble ses vêtements afin de pouvoir marcher librement et sans entrave. Elle exprime une disponibilité, une vigilance et une disposition à se mettre en route. Mais Benoît précise que cette ceinture est faite de deux choses : la foi et l’observance des bonnes œuvres. La foi nous attache au Christ et nous donne la direction ; les bonnes œuvres rendent visible, dans notre existence, la réalité de cet attachement. L’une ne peut véritablement être séparée des autres. Une foi qui ne transforme jamais notre manière de vivre risque de rester une parole sans conséquence, tandis que des œuvres accomplies sans amour ni confiance peuvent devenir une simple recherche de mérite ou de satisfaction personnelle.
+
+C’est pourquoi saint Benoît ajoute que nous devons marcher sous la conduite de l’Évangile. Il ne nous demande pas de suivre d’abord nos propres raisonnements, nos préférences ou l’idée que nous nous faisons d’une vie parfaite. L’Évangile est le chemin qui nous précède et nous indique la direction. Il nous apprend à regarder le Christ, à recevoir sa parole et à laisser celle-ci éclairer nos décisions. Marcher sous sa conduite signifie accepter que notre vie soit progressivement orientée par lui, même lorsque cette direction vient contrarier nos habitudes, notre impatience ou notre désir de tout maîtriser.
+
+Le but de cette marche est exprimé avec beaucoup de sobriété : voir celui qui nous a appelés à son règne. Tout commence donc par un appel reçu. Nous ne sommes pas les auteurs de notre vocation à la vie éternelle ; nous sommes ceux que Dieu a appelés. Les bonnes œuvres ne sont pas un moyen d’acheter cet appel, ni de contraindre Dieu à nous accueillir. Elles sont la réponse concrète de celui qui a entendu la voix du Seigneur et qui désire désormais marcher avec lui. La grâce précède notre marche et la rend possible, mais elle ne nous dispense pas de marcher.
+
+La dernière phrase donne à cette exigence toute sa force : si nous voulons habiter la demeure de Dieu, il nous faut y courir par les bonnes œuvres. Benoît ne présente pas les bonnes œuvres comme un supplément facultatif de la vie chrétienne. Elles appartiennent au chemin lui-même. On ne peut pas prétendre désirer demeurer auprès de Dieu tout en refusant durablement de laisser cet amour transformer notre conduite. La foi nous ouvre le chemin, mais ce chemin doit être parcouru dans notre existence réelle. C’est dans notre manière de parler, de travailler, de servir, de pardonner et de traiter ceux qui nous entourent que notre réponse prend sa consistance.`,
+
+    mediter: `Il m’arrive de désirer profondément être auprès de Dieu, de vouloir retrouver cette proximité et cette paix que je sais pouvoir recevoir de lui. Pourtant, entre ce désir et ma vie quotidienne, il peut y avoir une distance. Je peux aimer entendre sa parole, être touché par elle, et néanmoins continuer à vivre selon mes habitudes, mes impatiences et mes propres volontés. Je voudrais parfois que le désir suffise, comme si le fait de vouloir changer était déjà une manière de changer.
+
+Mais saint Benoît me rappelle que la vie avec Dieu est une marche. Il ne me demande pas de rester immobile à contempler le chemin, ni de me désespérer parce que je ne suis pas encore arrivé. Il m’invite à avancer, avec la foi pour ceinture et l’Évangile pour guide. Cela suppose de consentir à ce que ma foi ne demeure pas seulement dans mes pensées, mais qu’elle descende jusque dans mes gestes les plus ordinaires.
+
+Je peux alors m’interroger sur ce que signifie réellement marcher sous la conduite de l’Évangile. Est-ce que je laisse la parole du Christ éclairer ma façon de réagir lorsque je suis contrarié ? Est-ce que je cherche à servir lorsque cela ne m'apporte aucune reconnaissance ? Est-ce que je sais retenir une parole inutile, renoncer à un jugement intérieur, faire preuve de patience lorsque les circonstances ne correspondent pas à ce que j'aurais voulu ? Ces choses semblent parfois bien modestes, mais elles sont précisément le lieu où la foi devient une manière de vivre.
+
+La phrase de Benoît m'invite aussi à examiner mon rapport aux bonnes œuvres. Je pourrais être tenté de les considérer comme des obligations supplémentaires, comme une liste de choses à accomplir pour être en règle avec Dieu. Mais ce serait manquer leur sens profond. Elles ne sont pas le prix de son amour. Elles sont le fruit d'une vie qui se laisse conduire par lui. Je ne marche pas pour devenir digne d'être aimé ; je marche parce que j'ai été appelé et que je désire répondre à cet amour.
+
+Et peut-être faut-il entendre particulièrement le mot « courir ». Il ne s'agit pas de s'agiter, de multiplier les pratiques ou de se soumettre à une exigence impossible. Il exprime plutôt l'élan de celui qui a découvert où se trouve la vie et qui ne veut plus remettre indéfiniment à demain sa réponse. Même lentement, même avec des retours en arrière, je peux reprendre la route. Le Seigneur ne m'appelle pas à admirer de loin sa demeure, mais à avancer vers lui, en lui confiant le pas d'aujourd'hui.`,
+
+    vivre: `Aujourd'hui, il ne s'agit pas de chercher à accomplir une multitude de bonnes œuvres, ni de transformer chaque moment de la journée en exercice spirituel. Il s'agit plutôt de laisser l'Évangile donner une direction concrète à ce que j'ai déjà à vivre. Ma journée comporte du travail, des responsabilités, des rencontres, des tâches domestiques et des moments partagés avec ceux qui me sont proches. Rien de cela n'est extérieur au chemin qui conduit vers Dieu. C'est précisément là que je suis appelé à marcher.
+
+Je peux commencer par recevoir la parole de Dieu sans précipitation, puis garder à l'esprit une attitude qu'elle m'invite à vivre. Peut-être sera-ce la patience devant une contrariété, le refus de répondre durement, l'attention portée à mon épouse ou à un membre de ma famille, ou encore l'accomplissement d'une tâche que je préférerais remettre à plus tard. Il ne s'agit pas de fabriquer artificiellement des occasions de faire le bien, mais de reconnaître celles qui se présentent déjà et d'y répondre avec davantage de disponibilité.
+
+Lorsque je manque à cette disposition, je peux revenir au Seigneur sans me décourager et sans chercher à compenser ma faute par une accumulation de pratiques. La fidélité ne consiste pas à ne jamais tomber, mais à ne pas faire de la chute une raison de s'éloigner davantage. Je peux reconnaître ce qui n'a pas été juste, demander pardon et reprendre le chemin.
+
+La Règle ne me demande donc pas de quitter mes responsabilités pour aller chercher Dieu ailleurs. Elle m'apprend à marcher vers lui au milieu de ma vie, sous la conduite de l'Évangile. Aujourd'hui, une seule bonne œuvre accomplie dans l'amour, une parole retenue, un service rendu avec simplicité ou une patience offerte peuvent devenir une véritable réponse à son appel.
+
+Je ne veux pas seulement désirer la demeure de Dieu : je veux apprendre, aujourd'hui, à marcher vers elle.`
+},
+
 
   6: {
     titre: "Habiter la demeure de Dieu",
