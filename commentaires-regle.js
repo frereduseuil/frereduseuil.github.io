@@ -528,12 +528,51 @@ Je ne veux pas seulement désirer la demeure de Dieu : je veux apprendre, aujour
 },
 
 
-  6: {
-    titre: "Habiter la demeure de Dieu",
-    comprendre: "",
-    mediter: "",
-    vivre: ""
-  },
+
+6: {
+    titre: `Habiter la demeure de Dieu`,
+
+    comprendre: `Après nous avoir invités à nous mettre en marche sous la conduite de l’Évangile, saint Benoît nous conduit maintenant un peu plus loin. Il nous fait poser une question essentielle, empruntée au psaume : « Seigneur, qui habitera dans ta demeure ? Qui reposera sur ta montagne sainte ? » Il ne s'agit plus seulement de savoir quel chemin emprunter, mais de comprendre quelle vie permet de demeurer auprès de Dieu.
+
+Cette question est importante, car elle déplace notre regard. Nous pourrions facilement nous préoccuper de nos pratiques, de nos efforts, de nos progrès ou de notre fidélité à une règle. Mais Benoît nous invite d'abord à nous tourner vers le Seigneur et à lui demander lui-même ce qu'il attend de ceux qui désirent habiter auprès de lui. Nous ne définissons pas seuls les conditions de cette demeure. C'est Dieu qui nous indique le chemin.
+
+La réponse du psaume peut sembler exigeante : celui qui habite la demeure du Seigneur est celui qui marche sans tache, pratique la justice, dit la vérité du fond de son cœur et refuse de faire du mal à son prochain. Il ne suffit donc pas d'avoir une vie religieuse, de connaître les commandements ou de pratiquer certains exercices spirituels. La relation avec Dieu doit rejoindre toute notre existence, y compris les aspects les plus ordinaires de notre comportement. Elle concerne notre parole, nos intentions, nos jugements et notre manière de considérer les autres.
+
+Benoît insiste particulièrement sur la vérité intérieure. Il ne parle pas seulement de ne pas mentir ouvertement, mais de dire la vérité « du fond de son cœur ». Cette précision nous conduit au-delà des apparences. Il est possible de tenir extérieurement un discours juste tout en entretenant intérieurement des jugements injustes, de la médisance ou du mépris. Il est également possible de ne jamais prononcer une parole blessante tout en nourrissant en soi des pensées qui diminuent l'autre. Le psaume nous rappelle que Dieu ne regarde pas uniquement ce qui se voit : il connaît le cœur dans lequel prennent naissance nos paroles et nos actes.
+
+La suite du paragraphe approfondit encore cette exigence en évoquant les conseils du diable et ses suggestions. Saint Benoît ne décrit pas seulement les fautes qui finissent par être commises ; il s'intéresse au commencement du mal, au moment où une pensée apparaît et cherche à s'installer en nous. Une parole entendue, une contrariété, une blessure d'amour-propre ou une comparaison peuvent faire naître une pensée de colère, de supériorité, de méfiance ou de jugement. Si nous la laissons grandir, elle peut progressivement orienter notre regard et notre conduite.
+
+C'est pourquoi Benoît demande de saisir les premiers rejetons de la pensée diabolique et de les briser contre le Christ. L'image est forte. Il ne s'agit pas de nier l'existence de nos pensées, ni de nous condamner parce qu'une tentation se présente. Une pensée qui surgit n'est pas encore un consentement. Mais nous sommes invités à ne pas lui donner immédiatement notre adhésion. Il faut apprendre à la reconnaître, à la remettre devant le Christ et à ne pas la laisser devenir la règle de notre conduite.
+
+Briser ces pensées contre le Christ signifie les confronter à sa vérité et à son amour. Là où l'orgueil voudrait nous faire croire que nous sommes meilleurs, le Christ nous enseigne l'humilité. Là où la colère nous pousse à rendre le mal pour le mal, il nous montre le chemin du pardon. Là où le soupçon nous enferme dans une interprétation défavorable de l'autre, il nous invite à la charité. Ce n'est donc pas par la seule force de notre volonté que nous pouvons garder notre cœur, mais en laissant le Christ devenir le lieu où nos pensées sont examinées, purifiées et réorientées.
+
+Saint Benoît nous rappelle ainsi que la demeure de Dieu n'est pas seulement une réalité future que nous espérons atteindre après notre mort. Elle est aussi le terme vers lequel notre existence entière est appelée à se tourner. Et le chemin commence déjà dans le secret du cœur, bien avant que nos pensées deviennent des paroles ou des actes.`,
+
+    mediter: `Cette question du psaume mérite que je m'y arrête personnellement : « Seigneur, qui habitera dans ta demeure ? » Je peux désirer être auprès de Dieu, vouloir lui appartenir davantage et chercher à retrouver une vie plus fidèle. Mais suis-je prêt à le laisser regarder ce qui se passe réellement en moi ? Il est parfois plus facile de s'occuper de ses pratiques religieuses que d'accepter de regarder avec vérité ses pensées, ses jugements et ses intentions.
+
+Je peux faire attention à mes paroles devant les autres, éviter les disputes et ne pas exprimer certaines critiques, tout en conservant intérieurement des jugements sévères. Je peux me convaincre que je n'ai rien fait de mal parce que je n'ai rien dit, alors que mon cœur a déjà condamné, méprisé ou écarté quelqu'un. Le psaume vient alors déranger cette tranquillité apparente. Il me rappelle que la vérité chrétienne ne concerne pas seulement ce que je montre, mais aussi ce que je nourris dans le secret.
+
+Il y a également ces pensées qui naissent presque sans que je m'en aperçoive. Une remarque me contrarie et je commence à juger celui qui l'a prononcée. Une situation ne se déroule pas comme je le souhaitais et je laisse monter l'irritation. Je me compare aux autres et je découvre en moi le sentiment d'être plus juste, plus raisonnable ou plus lucide. Parfois, ces pensées ne sont même pas suivies d'un acte visible. Elles restent silencieuses, mais elles occupent mon cœur et peuvent finir par m'éloigner de la charité.
+
+Saint Benoît m'invite à ne pas leur laisser toute la place. Je n'ai pas à me désespérer de découvrir en moi de telles pensées, comme si leur présence prouvait que ma foi était fausse ou que je ne pouvais pas avancer. Mais je ne dois pas non plus les accueillir avec complaisance. Je peux les reconnaître pour ce qu'elles sont, sans les justifier, puis les remettre devant le Christ.
+
+C'est peut-être là que se trouve une véritable forme de dépouillement. Il ne s'agit pas seulement de renoncer à certaines choses extérieures, mais aussi de renoncer à entretenir les pensées qui nourrissent mon orgueil, ma volonté d'avoir raison ou mon désir de juger les autres. Je peux accepter de ne pas avoir le dernier mot, de ne pas interpréter immédiatement les intentions de mon prochain et de ne pas faire de mes impressions une vérité définitive.
+
+Je voudrais pouvoir habiter la demeure du Seigneur, mais cette demeure ne peut être séparée de la vérité et de la charité. Je ne peux pas demander à Dieu de me recevoir auprès de lui tout en refusant qu'il transforme ma manière de regarder ceux qu'il aime. Il ne me demande pas de me présenter devant lui avec un cœur déjà parfait. Il m'invite à lui ouvrir ce cœur, précisément là où il demeure encore fermé, blessé ou attaché à ses propres jugements.`,
+
+    vivre: `Aujourd'hui, je peux prendre au sérieux les premiers mouvements de mon cœur, sans tomber dans une surveillance anxieuse de toutes mes pensées. Il ne s'agit pas de chercher à contrôler chaque idée qui me traverse, mais d'apprendre à reconnaître celles auxquelles je risque de donner mon consentement. Lorsqu'une contrariété fait naître un jugement, je peux essayer de ne pas le développer, de ne pas lui chercher immédiatement des justifications et de ne pas le transformer en parole blessante.
+
+Dans les relations familiales, cela peut commencer par une attention plus grande à la manière dont je considère les personnes qui vivent auprès de moi. Il est facile de s'habituer aux défauts des autres, de les anticiper, de leur attribuer des intentions ou de laisser certaines irritations devenir permanentes. Pourtant, la charité commence aussi dans cette manière de regarder. Je peux accepter de ne pas réduire quelqu'un à ce qui me déplaît chez lui et apprendre à lui laisser la possibilité d'être autre chose que l'image que je me suis construite.
+
+Au travail, dans les conversations et dans les rencontres quotidiennes, je peux également veiller à ne pas accueillir les discours qui rabaissent ou blessent les autres. Cela ne signifie pas devoir intervenir dans chaque conversation ou devenir le juge de toutes les paroles entendues. Il s'agit plutôt de ne pas prendre plaisir à la médisance, de ne pas l'alimenter et de ne pas laisser une parole injuste devenir une vérité simplement parce qu'elle a été répétée.
+
+Enfin, lorsque je découvre en moi une pensée mauvaise, je peux la remettre au Christ dans une prière très simple : lui demander de purifier mon regard et de m'aider à ne pas consentir à ce qui m'éloigne de la charité. Puis continuer ma journée, sans ruminer cette pensée ni me condamner indéfiniment. Le but n'est pas de devenir obsédé par la pureté de son cœur, mais de laisser progressivement le Christ y prendre davantage de place.
+
+La demeure de Dieu commence peut-être à se préparer ainsi, dans ces moments discrets où personne ne voit ce qui se passe en nous, mais où nous choisissons de ne pas laisser le mal grandir. C'est une fidélité humble, qui ne cherche pas à paraître juste, mais qui accepte d'être conduite et corrigée par le Seigneur.
+
+Seigneur, garde mon cœur dans ta vérité. Apprends-moi à reconnaître ce qui m'éloigne de toi et à remettre au Christ les premières pensées qui me détournent de la charité.`
+},
+
 
   7: {
     titre: "Ne pas s'attribuer le bien que Dieu accomplit en nous",
