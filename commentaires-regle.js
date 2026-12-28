@@ -570,9 +570,7 @@ Enfin, lorsque je découvre en moi une pensée mauvaise, je peux la remettre au 
 
 La demeure de Dieu commence peut-être à se préparer ainsi, dans ces moments discrets où personne ne voit ce qui se passe en nous, mais où nous choisissons de ne pas laisser le mal grandir. C'est une fidélité humble, qui ne cherche pas à paraître juste, mais qui accepte d'être conduite et corrigée par le Seigneur.
 
-Seigneur, garde mon cœur dans ta vérité. Apprends-moi à reconnaître ce qui m'éloigne de toi et à remettre au Christ les premières pensées qui me détournent de la charité.`
-},
-
+Seigneur, garde mon cœur dans ta vérité. Apprends-moi à reconnaître ce qui m'éloigne de toi et à remettre au Christ les premières pensées qui me détournent de la 
 
   7: {
     titre: "Ne pas s'attribuer le bien que Dieu accomplit en nous",
