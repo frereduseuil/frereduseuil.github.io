@@ -574,9 +574,40 @@ Seigneur, garde mon cœur dans ta vérité. Apprends-moi à reconnaître ce qui 
   },
 
   7: {
-    titre: "Ne pas s'attribuer le bien que Dieu accomplit en nous",
-    comprendre: "",
-    mediter: "",
-    vivre: ""
+    titre: `Ne pas s'attribuer le bien que Dieu accomplit en nous`,
+
+    comprendre: `Après avoir décrit celui qui désire habiter dans la demeure de Dieu, saint Benoît précise maintenant une disposition intérieure essentielle : celui qui avance sur ce chemin ne doit pas s'enorgueillir du bien qu'il accomplit. Il peut observer la Règle, persévérer dans la prière, accomplir son travail avec sérieux et chercher à vivre dans la charité. Mais il ne doit jamais finir par considérer ces efforts comme une propriété personnelle, comme si tout cela était le résultat de sa seule volonté.
+
+Benoît ne condamne pas les bonnes œuvres. Il ne demande pas de minimiser le bien accompli ni de faire comme si les efforts n'avaient aucune importance. Il invite plutôt à reconnaître leur véritable origine. Si nous avons pu avancer, résister à une tentation, reprendre une pratique abandonnée ou accomplir un acte de charité, nous ne pouvons pas oublier que la grâce de Dieu nous a précédés et soutenus. Même notre désir de revenir vers lui est déjà un don.
+
+C'est pourquoi Benoît reprend les paroles du psaume : « Non pas à nous, Seigneur, non pas à nous, mais à ton nom donne la gloire. » Cette parole vient remettre les choses à leur juste place. Le bien ne doit pas devenir un motif de satisfaction orgueilleuse, encore moins un moyen de nous comparer aux autres. Il doit nous conduire à rendre grâce. Ce que Dieu accomplit en nous ne nous appartient pas comme un mérite dont nous pourrions tirer notre propre gloire.
+
+L'exemple de saint Paul est particulièrement éclairant. Lui qui a tant travaillé à l'annonce de l'Évangile aurait pu regarder les fruits de sa mission et s'en attribuer le succès. Pourtant, il affirme : « C'est par la grâce de Dieu que je suis ce que je suis. » Paul ne nie pas son travail, ses efforts ou les épreuves traversées. Il reconnaît simplement que rien de tout cela ne peut être séparé de l'action de Dieu. Sa vie entière est devenue une réponse à une grâce reçue.
+
+Cette attitude nous protège d'une illusion très subtile : celle de croire que notre fidélité nous rend meilleurs que ceux qui ne suivent pas le même chemin. Nous pouvons commencer par chercher sincèrement Dieu et finir par nous attacher à l'image que nous avons de notre propre vertu. La prière, la discipline et les bonnes œuvres deviennent alors, sans que nous nous en rendions toujours compte, des raisons de nous sentir supérieurs. Nous ne cherchons plus seulement à aimer Dieu, nous cherchons aussi à nous rassurer sur notre valeur.
+
+Saint Benoît nous ramène donc à une humilité profonde. Il ne s'agit pas de nier le bien, mais de le recevoir comme un don et de le remettre à Dieu. L'humilité ne consiste pas à se mépriser ni à prétendre que nous sommes incapables de faire quoi que ce soit. Elle consiste à ne pas nous installer à la place de Dieu, à reconnaître que notre vie spirituelle ne repose pas sur notre seule maîtrise et que nous avons toujours besoin de sa grâce.`,
+
+    mediter: `Je peux facilement désirer retrouver une vie plus fidèle, reprendre mes habitudes de prière, respecter davantage la Règle et corriger certains comportements. Lorsque j'y parviens, je peux en éprouver une satisfaction légitime. Mais cette satisfaction peut devenir dangereuse si je commence à regarder ce que j'accomplis comme la preuve de ma valeur ou de ma supériorité.
+
+Il m'arrive peut-être de me sentir meilleur lorsque je prie davantage, lorsque je respecte mes engagements ou lorsque je parviens à éviter une faute. Je peux alors regarder ceux qui vivent autrement avec une certaine sévérité, oublier mes propres fragilités et ne plus voir que le chemin de chacun est différent. Pourtant, je ne connais ni les combats intérieurs des autres ni la manière dont Dieu agit dans leur vie.
+
+Ce paragraphe m'invite aussi à regarder ma volonté de maîtrise. Je voudrais parfois être capable de tout organiser, de suivre parfaitement mes engagements et de constater des progrès visibles. Mais la vie avec Dieu n'est pas une construction dont je serais seul l'architecte. Je peux prendre des décisions, faire des efforts et demeurer fidèle à ce qui m'est demandé, sans pour autant prétendre maîtriser les fruits de cette fidélité.
+
+Si je parviens à reprendre la prière après une période de négligence, je peux remercier Dieu plutôt que me féliciter d'avoir enfin retrouvé la volonté nécessaire. Si je réussis à me taire au lieu de juger quelqu'un, je peux reconnaître que la grâce m'a aidé à choisir la charité. Et si je retombe dans une faiblesse, je n'ai pas à conclure que tout dépendait de mes efforts et que je suis désormais incapable d'avancer. Je peux revenir humblement vers le Seigneur.
+
+Il y a là une véritable liberté. Je n'ai plus besoin de faire de mes progrès une preuve de ma valeur, ni de mes échecs une condamnation définitive. Je peux recevoir le bien avec reconnaissance et reconnaître mes limites sans désespoir. Tout cela me ramène à Dieu, qui ne cesse pas de m'appeler malgré mes lenteurs et mes infidélités.`,
+
+    vivre: `Aujourd'hui, je peux chercher à accomplir ce qui m'est demandé avec sérieux, sans faire de ma fidélité un sujet de satisfaction personnelle. Je peux prier, travailler, tenir mes engagements familiaux et pratiquer les exercices de la Règle, non pour construire une image de moi-même, mais parce que je désire répondre à l'amour de Dieu.
+
+Lorsque je réussis à accomplir quelque chose de bien, je peux prendre un instant pour rendre grâce. Il ne s'agit pas de multiplier les formules ou de m'interdire toute joie, mais de reconnaître simplement que je n'avance pas seul. Le bien accompli peut devenir une occasion de remercier Dieu plutôt qu'un motif de me glorifier.
+
+Dans mes relations avec les autres, je peux également veiller à ne pas comparer leur manière de vivre à la mienne. Je ne suis pas appelé à mesurer leur fidélité à partir de mes propres pratiques. Je peux témoigner de ce que je crois sans chercher à paraître plus juste, plus discipliné ou plus avancé. La charité me demande de regarder chacun avec patience, en sachant que je dépends moi-même de la miséricorde de Dieu.
+
+Enfin, lorsque je constate mes faiblesses, je peux éviter de vouloir tout réparer par un redoublement de contrôle. Je peux reconnaître ce qui n'a pas été juste, demander pardon et reprendre humblement le chemin. La fidélité ne consiste pas à ne jamais tomber, mais à ne pas faire de soi-même le centre de sa propre vie.
+
+Que mes efforts ne deviennent donc jamais une gloire personnelle. Qu'ils soient plutôt une réponse reconnaissante à celui qui me donne la force de marcher. Je peux faire ce qui dépend de moi, mais je dois apprendre à recevoir de Dieu ce que je ne peux produire par mes seules forces.
+
+Seigneur, préserve-moi de l'orgueil lorsque j'accomplis le bien. Apprends-moi à recevoir ta grâce avec reconnaissance, à ne pas me comparer aux autres et à ne jamais m'attribuer ce qui vient de toi. Que toute ma vie rende gloire à ton nom.`
   }
 };
